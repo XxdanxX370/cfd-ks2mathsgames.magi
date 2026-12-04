@@ -1,0 +1,12 @@
+[
+  {"type":"game","title":"Pocket Builder","genre":"Sandbox","icon":"🧱","description":"Build a tiny landscape one block at a time."},
+  {"type":"game","title":"Star Hopper","genre":"Arcade","icon":"🚀","description":"A playful original game idea about hopping between colorful little planets."},
+  {"type":"game","title":"Cloud Café","genre":"Cozy","icon":"☁️","description":"Dream up a floating café and invent the treats on the menu."},
+  {"type":"game","title":"Neon Drift","genre":"Racing","icon":"🏎️","description":"An imaginary night-racing adventure through a glowing city."},
+  {"type":"game","title":"Critter Camp","genre":"Adventure","icon":"🦊","description":"Explore a forest camp and meet a cast of friendly creatures."},
+  {"type":"game","title":"Tiny Tides","genre":"Exploration","icon":"🐚","description":"Wander along a miniature shore and collect stories from the sea."},
+  {"type":"movie","title":"The Secret Garden","genre":"Fantasy","icon":"🌷","description":"A classic story of a hidden garden, friendship, and fresh beginnings."},
+  {"type":"movie","title":"A Trip to the Moon","genre":"Sci-fi · classic","icon":"🌙","description":"Georges Méliès's landmark 1902 silent fantasy short, available in public-domain collections."},
+  {"type":"movie","title":"The Wonderful Wizard of Oz","genre":"Fantasy · classic","icon":"🌪️","description":"A well-known fantasy story about Dorothy and her friends on a journey through Oz."},
+  {"type":"movie","title":"The Adventures of Prince Achmed","genre":"Animation · classic","icon":"🪄","description":"Lotte Reiniger's 1926 silhouette-animated fantasy feature and a landmark of animation history."}
+]
